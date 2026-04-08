@@ -1,0 +1,532 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family: 'Times New Roman', Times, serif;
+}
+html{
+    scroll-behavior: smooth;
+    scroll-padding-top: 80px;
+}
+body{
+    width: 100%;
+    height: 100vh;
+    overflow: hidden;
+}
+.header{
+    width:100%;
+    height: 80px;
+    padding: 0 5%;
+    display:flex;
+    align-items: center;
+    justify-content: space-between;
+    background-color:grey;
+    position: fixed;
+    top:0;
+    left: 0;
+    z-index: 100;
+}
+.header i{
+    color:green;
+    display: none;
+    font-size:50px;
+}
+.header .title{
+    margin:2px;
+    font-size: 20px;
+}
+.header .title span{
+    color: green;
+}
+.header .links{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap:1.5em;
+}
+.header .links a{
+    text-decoration: none;
+    color:black;
+    text-align: center;
+    transition: all ease-in 450ms;
+    position:relative;
+}
+.header .links a::after{
+    content:'';
+    position:absolute;
+    left:0;
+    bottom:-8px;
+    width:0;
+    height:4px;
+    background:url(fire.jpeg);
+    transition: all ease-in 0.3s;
+    border-radius: 6px;
+}
+.header .links a:hover{
+    color:green;
+}
+.header .links a:hover::after{
+    width:100%;
+}
+.hero-section{
+    margin-top:80px; 
+    display:flex;
+    width: 100%;
+    height: 550px;
+    padding: 20px 5%;
+    display: flex;
+    align-items:center;
+    justify-content:center;
+    background-color:rgb(13, 106, 143);
+    gap:30px;
+}
+.hero-section .left{
+    width:50%;
+    height:100%;
+    display: flex;
+    flex-direction: column;
+    align-items: start;
+    justify-content: space-evenly;
+    gap:20px;
+}
+.hero-section .left .intro{
+    /* width: 35%; */
+    border: 2px solid lightblue;
+    border-radius:8px;
+    box-shadow: 0px 0px 7px lightblue;
+    background-color: lightblue;
+    color:black;
+    display:flex;
+    padding: 12px;
+    align-items: center;
+    justify-content:space-evenly;
+}
+.hero-section .left h1{
+    font-size: 4em;
+}
+.hero-section .left h1 span{
+    color:blue
+}
+.hero-section .left .matter{
+    text-align: justify;
+    font-size: 20px; 
+    padding:5px;
+    
+}
+.hero-section .left .btn-switching{
+    border-color: blue;
+    border-radius: 6px;
+    padding:4px;
+    cursor: pointer;
+    background-color: blue;
+    color:white;
+}
+.hero-section .right{
+    width: 50%;
+    height: 100%;
+    background: url('nature.jpeg');
+    background-position: center;
+    background-size: cover;
+    background-repeat: no-repeat;
+    border-radius: 20px;    
+}
+.hero-section .right img{
+    width:100%;
+    height:700px;
+}
+.container{
+    margin-top:80px;
+    width:100%;
+    padding:25px 3%;
+    background: white;
+}
+.container .design h1{
+    width:100%;
+    height:70px;
+    display:flex;
+    align-items: center;
+    font-size: 3em;
+    background:url(fire.jpeg);
+    color:transparent;
+    background-clip: text;
+    animation: animi1 5s infinite;
+}
+@keyframes animi1{
+    0%{
+        background-position: 50%;
+    }
+    100%{
+        background-position: 100%;
+    }
+}
+.container .card-container{
+    width:100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap:20px;
+    
+}
+.container .card-container .card{
+    width:25%;
+    height: 450px;
+    margin:30px;
+    padding:3px;
+    border:2px solid blue;
+    display:flex;
+    flex-direction: column ;
+    align-items:center;
+    justify-content: start;
+    cursor: pointer;
+}
+
+.container .card-container .card:hover{
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.397);
+}
+.container .card-container .card img{
+    height:250px;
+    background-position:center;
+    background-size: cover;
+}
+.container .card-container .card p{
+    text-align: justify;
+    padding:10px;
+    color:blueviolet;
+}
+.container .card-container .card1{
+    width:25%;
+    height: 450px;
+    margin:30px;
+    padding:3px;
+    border:2px solid black;
+    display:flex;
+    flex-direction: column ;
+    align-items:center;
+    justify-content: start;
+    cursor: pointer;
+}
+
+.container .card-container .card1:hover{
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.301);
+}
+.container .card-container .card1 img{
+    height:250px;
+    background-position:top;
+    background-size: cover;
+}
+.container .card-container .card1 p{
+    text-align: justify;
+    padding:10px;
+    color:purple;
+}
+.container .card-container .card2{
+    width:25%;
+    height: 450px;
+    margin:30px;
+    padding:3px;
+    border:2px solid blueviolet;
+    display:flex;
+    flex-direction: column ;
+    align-items:center;
+    justify-content: start;
+    cursor: pointer;
+}
+
+.container .card-container .card2:hover{
+    box-shadow: 0 20px 30px rgba(0, 0, 0, 0.301);
+
+}
+.container .card-container .card2 img{
+    height:250px;
+    background-position:center;
+    background-size: cover;
+}
+.container .card-container .card2 p{
+    text-align: justify;
+    padding:10px;
+    color:green;
+}
+.container .card-container .card3{
+    width:25%;
+    height: 450px;
+    margin:30px;
+    padding:3px;
+    border:2px solid greenyellow;
+    display:flex;
+    flex-direction: column ;
+    align-items:center;
+    justify-content: start;
+    cursor: pointer;
+}
+
+.container .card-container .card3:hover{
+    box-shadow: 0 20px 30px rgba(0, 0, 0, 0.301);
+
+}
+.container .card-container .card3 img{
+    height:250px;
+    background-position:center;
+    background-size: cover;
+}
+.container .card-container .card3 p{
+    text-align: justify;
+    padding:10px;
+    color:maroon;
+}
+.container1{
+    width:100%;
+    padding: 0 25px;
+}
+.container1 .title h1{
+    width:100%;
+    font-size: 3em;
+    background: url(title.png);
+    Color: transparent;
+    background-clip: text;
+    animation:design 10s infinite;
+}
+@keyframes design{
+    0%{
+        background-position: 50%;
+    }
+    100%{
+        background-position: 100%;
+    }
+}
+.container1 .card-container{
+    width:100%;
+    padding:25px 5%;
+    margin: 25px 0;
+    display: flex;
+    align-items: center;
+    gap:3.5em;
+}
+.container1 .card-container .card{
+    width:25%;
+    border: 2px solid burlywood;
+    border-radius: 6px;
+    overflow: hidden;
+    display:flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    cursor:pointer;
+    transition: all ease-in 400ms;
+    object-fit: cover;
+
+}
+.container1 .card-container .card .icon{
+    width:100%;
+    height: 180px;
+    background-color: blue;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.container1 .card-container .card:hover{
+    box-shadow: 10px 0 30px rgba(255, 0, 0, 0.26);
+    transform: translateY(-20px) translateX(-20px);
+}
+.container1 .card-container .card h2{
+    margin-top: 20px;
+}
+.container1 .card-container .card p{
+    text-align: justify;
+    line-height: 20px;
+    padding: 15px 10px;
+}
+
+.container1 .card-container .card .icon i{
+    font-size: 60px;
+    background: linear-gradient(210deg, skyblue, maroon);
+    color:transparent;
+    background-clip: text;
+    transition: all ease-in 500ms;
+}
+.container1 .card-container .card:hover .icon i{
+    transform:rotateX(360deg);
+}
+.about-container{
+    margin-top:80px;
+    width:100%;
+    padding: 0 5%;
+    background-color: white;
+    margin-bottom: 20px;
+}
+.about-container h1{
+    margin-bottom: 20px;
+}
+.about-container .branches{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap:3em;
+}
+.about-container .branches img{
+    width:50%;
+    height: 100%;
+    border: 2px solid blueviolet;
+    border-radius: 10px;
+}
+.about-container .branches img{
+    margin-top: 20px;
+}
+.about-container .branches .sub-branches{
+    width:50%;
+    display: flex;
+    flex-direction: column;
+    align-items: start;
+    justify-content: start;
+    line-height: 28px;
+    text-align: justify;
+}
+.footer{
+    width: 100%;
+    height:300px;
+    padding:20px 5%;
+    display: flex;
+    align-items: center;
+    justify-content: space-evenly;
+    gap:3em;
+    background-color:black;
+}
+.footer .col-3,.col-2 h2{
+    margin-bottom: 10px;
+}
+.footer .col-3{
+    width:35%;
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+    align-items:start;
+    justify-content: start;
+    line-height: 30px;
+    padding:28px;
+    text-align: justify;
+    color: white;
+}
+.footer .col-2{
+    width:20%;
+    height:100%;
+    padding:20px;
+    gap:10px;
+    font-weight: 550px;
+    color: white;
+}
+.footer .col-2 ul{
+    list-style:none;
+    display: flex;
+    flex-direction: column;
+    gap: 1.5em;
+    transition: all ease-in 0.5s;
+}
+
+.footer .col-2 ul li{
+    transition: all ease-in 0.5s;
+}
+.footer .col-2 ul li a{
+    text-decoration: none;
+    color:white;
+}
+.footer .col-2 ul li:hover{
+    transform:translateX(20px);
+}
+.footer-caption{
+    width: 100%;
+    height: 40px;
+    display: flex;
+    align-items: center;
+    justify-content: center;    
+    font-weight: 700;
+    background: black;
+    color:white;
+}
+
+@media screen and (max-width: 420px) {
+    .header .links{
+        display:none;
+    }
+    .header i{
+        display:block;
+    }
+    .hero-section{
+        display: flex;
+        flex-direction:column;
+        height: 1000px;
+    }
+    .hero-section .left{
+        width:100%;
+        height:50%;
+        gap:2px;
+        font: size 1em;
+    }
+    .hero-section .right{
+        width:100%;
+        height:50%;
+        margin-top: 175px;
+    }
+    .container .design h1{
+        font-size: 2em;
+    }
+    .container .card-container{
+        flex-direction: column;
+    }
+    .container .card-container .card{
+        width:100%;
+        height: 400px;
+    }
+    .container .card-container .card1{
+        width:100%;
+        height: 400px;}
+    .container .card-container .card2{
+        width:100%;
+        height: 400px;}
+    .container .card-container .card3{
+        width:100%;
+        height: 400px;
+    }
+    .container1 .title h1{
+        font-size: 30px;
+    }
+    .container1 .card-container{
+        flex-direction: column;
+    }
+    .container1 .card-container .card{
+        width:100%;
+    }
+    .about-container .branches{
+        flex-direction: column;
+        height: 800px;
+    }
+    .about-container .branches img{
+        width: 100%;
+        margin-top: 50px;
+    }
+    .about-container .branches .sub-branches{
+        width: 100%;
+    }
+    .about-container .branches:nth-child(2){
+        flex-direction: column-reverse;
+    }
+    .footer{
+        width:100%;
+        height: 800px;
+        flex-wrap: wrap;
+    }
+    .footer .col-2{
+        width: 43%;
+        height:45%;
+        font-size: 15px;
+        line-height: 25px;
+    }
+    .footer .col-3{
+        width:43%;
+        height: 45%;
+        line-height: 20px;
+        font-size: 15px;
+    }
+    .footer .col-3 h2{
+        font-size:15px;
+        
+    }
+}
